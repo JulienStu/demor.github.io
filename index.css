@@ -188,7 +188,7 @@ h3 {
 }
 
 /* ======================================================
-   Chronicle (history.html)
+   Page shell (shared by history.html and advent.html)
    ====================================================== */
 .chronicle {
   max-width: 1100px;
@@ -214,7 +214,6 @@ h3 {
 
 /* These PNGs have a solid black background: blend them into the dark page */
 .hero-crest,
-.scroll-banner img,
 .site-header .home img,
 .site-footer img {
   mix-blend-mode: lighten;
@@ -234,50 +233,6 @@ h3 {
   margin: 0 auto 2.5rem;
   max-width: 22ch;
   color: var(--text);
-}
-
-.hero .figure {
-  max-width: 960px;
-  margin: 0 auto;
-}
-
-/* ---------- Figures ---------- */
-.figure {
-  margin: 0;
-}
-
-.figure img {
-  width: 100%;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-  background: #000;
-}
-
-.figure figcaption {
-  margin-top: 0.6rem;
-  font-size: 0.85rem;
-  font-style: italic;
-  color: var(--muted);
-  text-align: center;
-}
-
-.figure--portrait {
-  max-width: 400px;
-  justify-self: center;
-  width: 100%;
-}
-
-.figure-pair .figure img {
-  aspect-ratio: var(--ratio, auto);
-  object-fit: cover;
-}
-
-.figure-pair {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  align-items: start;
 }
 
 /* ---------- Ornamental divider ---------- */
@@ -304,59 +259,6 @@ h3 {
   box-shadow: 0 0 0 6px var(--bg);
 }
 
-/* ---------- Chapters ---------- */
-.chapter {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: 3rem;
-  align-items: center;
-}
-
-.chapter.reverse .chapter-text {
-  order: 2;
-}
-
-.chapter h2 {
-  font-size: 1.5rem;
-  margin: 0 0 1.25rem;
-}
-
-.chapter h2::after {
-  content: "";
-  display: block;
-  width: 3rem;
-  height: 2px;
-  margin-top: 0.75rem;
-  background: var(--crimson);
-}
-
-.chapter-number {
-  display: block;
-  font-size: 0.75rem;
-  letter-spacing: 0.3em;
-  color: var(--muted);
-  margin-bottom: 0.35rem;
-}
-
-.chapter-text > p:first-of-type::first-letter {
-  float: left;
-  font-family: var(--font-display);
-  font-size: 3.4em;
-  line-height: 0.85;
-  padding: 0.08em 0.12em 0 0;
-  color: var(--crimson-bright);
-}
-
-/* ---------- Scroll banner ---------- */
-.scroll-banner {
-  margin: 4rem auto;
-  max-width: 900px;
-}
-
-.scroll-banner img {
-  width: 100%;
-}
-
 /* ---------- Quote ---------- */
 .chronicle blockquote {
   margin: 1.75rem 0;
@@ -369,45 +271,6 @@ h3 {
   line-height: 1.5;
   color: var(--text);
   max-width: var(--measure);
-}
-
-/* ---------- Closing line ---------- */
-.closing {
-  text-align: center;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.35rem;
-  color: var(--bronze-light);
-}
-
-.chronicle .closing p {
-  margin: 0 auto;
-}
-
-/* ---------- Founder card ---------- */
-.founder {
-  display: grid;
-  grid-template-columns: 260px minmax(0, 1fr);
-  gap: 2.5rem;
-  align-items: center;
-  padding: 2.5rem;
-  background: linear-gradient(160deg, var(--surface-2), var(--surface));
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  box-shadow: var(--shadow);
-}
-
-.founder h2 {
-  font-size: 1.5rem;
-  margin: 0 0 0.25rem;
-}
-
-.founder .title {
-  display: block;
-  font-family: var(--font-display);
-  font-style: italic;
-  color: var(--muted);
-  margin-bottom: 1.25rem;
 }
 
 .badge {
@@ -449,209 +312,6 @@ h3 {
   opacity: 0.8;
 }
 
-/* ======================================================
-   Advent (advent.html)
-   ====================================================== */
-.advent .hero {
-  padding-bottom: 0;
-}
-
-.advent .hero h1 {
-  max-width: none;
-  margin-bottom: 2rem;
-  font-size: clamp(1.5rem, 7vw, 3rem);
-}
-
-/* ---------- Prolog ---------- */
-.advent-prolog {
-  max-width: 60ch;
-  margin: 0 auto 3rem;
-  text-align: center;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.2rem;
-  line-height: 1.7;
-  color: var(--text);
-}
-
-.chronicle .advent-prolog p {
-  margin: 0 auto 1em;
-}
-
-.chronicle .advent-prolog .advent-prolog-note {
-  margin-top: 1.75rem;
-  font-family: var(--font-body);
-  font-style: normal;
-  font-size: 0.8rem;
-  text-transform: uppercase;
-  letter-spacing: 0.22em;
-  color: var(--bronze-light);
-}
-
-/* ---------- Day calendar (Mo–So) ---------- */
-.advent-nav {
-  max-width: 24rem;
-  margin: 0 auto 3.5rem;
-}
-
-.advent-weekdays,
-.advent-nav ul {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 0.5rem;
-}
-
-.advent-weekdays {
-  margin-bottom: 0.6rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--line);
-  font-size: 0.7rem;
-  text-transform: uppercase;
-  letter-spacing: 0.15em;
-  text-align: center;
-  color: var(--bronze-light);
-}
-
-/* Saturday and Sunday headings */
-.advent-weekdays span:nth-child(n + 6) {
-  color: var(--crimson-bright);
-}
-
-.advent-nav ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-/* 1 December 2026 is a Tuesday: start in the second column */
-.advent-nav .advent-first {
-  grid-column-start: 2;
-}
-
-.advent-nav a {
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  color: var(--text);
-  text-decoration: none;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  background: var(--surface);
-  transition: background 0.15s, border-color 0.15s, color 0.15s;
-}
-
-.advent-nav a:hover,
-.advent-nav a:focus-visible {
-  background: var(--crimson);
-  border-color: var(--crimson-bright);
-  color: #fff;
-}
-
-/* ---------- Day card ---------- */
-.advent-day {
-  max-width: 760px;
-  margin: 0 auto;
-  padding: 2.5rem 3rem;
-  background: linear-gradient(160deg, var(--surface-2), var(--surface));
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  box-shadow: var(--shadow);
-  scroll-margin-top: 5rem;
-}
-
-.advent-head {
-  text-align: center;
-  margin-bottom: 1.75rem;
-}
-
-.advent-date {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.22em;
-  color: var(--bronze-light);
-}
-
-.advent-intro {
-  padding-bottom: 1.5rem;
-  margin-bottom: 1.75rem;
-  border-bottom: 1px solid var(--line);
-  font-style: italic;
-  color: var(--muted);
-}
-
-.chronicle .advent-intro p {
-  margin-bottom: 0.4em;
-}
-
-.advent-day h2 {
-  font-size: 1.5rem;
-  margin: 0 0 1.25rem;
-}
-
-.advent-day h2::after {
-  content: "";
-  display: block;
-  width: 3rem;
-  height: 2px;
-  margin-top: 0.75rem;
-  background: var(--crimson);
-}
-
-.chronicle .advent-story p {
-  margin-bottom: 0.6em;
-}
-
-.advent-story > p:first-of-type::first-letter {
-  float: left;
-  font-family: var(--font-display);
-  font-size: 3.4em;
-  line-height: 0.85;
-  padding: 0.08em 0.12em 0 0;
-  color: var(--crimson-bright);
-}
-
-/* Chest update: what changed on the chest today */
-.advent-chest {
-  margin: 1.75rem 0 0;
-  padding: 1.1rem 1.4rem 1.2rem;
-  border: 1px solid var(--line);
-  border-left: 3px solid var(--bronze);
-  border-radius: var(--radius);
-  background: rgba(0, 0, 0, 0.28);
-}
-
-.chronicle .advent-chest p {
-  margin: 0;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.1rem;
-  line-height: 1.6;
-}
-
-.chronicle .advent-count {
-  margin: 1.5rem 0 0;
-}
-
-.chronicle .advent-moral {
-  margin: 1.5rem 0 0;
-  text-align: center;
-  border-left: 0;
-  border-top: 1px solid var(--line);
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(90deg, transparent, rgba(179, 23, 29, 0.12), transparent);
-  max-width: none;
-}
-
-/* Empty slots that still need their story */
-.advent-day.placeholder {
-  opacity: 0.55;
-  border-style: dashed;
-}
-
 /* ---------- Responsive ---------- */
 @media (max-width: 800px) {
   .site-header {
@@ -670,29 +330,6 @@ h3 {
     padding-top: 2.5rem;
   }
 
-  .chapter,
-  .founder {
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
-  }
-
-  .chapter.reverse .chapter-text {
-    order: 0;
-  }
-
-  .founder {
-    padding: 1.5rem;
-  }
-
-  .founder .figure {
-    max-width: 220px;
-    margin: 0 auto;
-  }
-
-  .advent-day {
-    padding: 1.75rem 1.25rem;
-  }
-
   .divider {
     margin: 3rem auto;
   }
@@ -701,11 +338,5 @@ h3 {
 @media (max-width: 480px) {
   body {
     font-size: 1.05rem;
-  }
-}
-
-@media (max-width: 360px) {
-  .figure-pair {
-    grid-template-columns: 1fr;
   }
 }
