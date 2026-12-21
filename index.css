@@ -1,0 +1,91 @@
+@font-face {
+	font-family: 'Univers 55';
+	src: url('fonts/univers-55-regular_ufonts.com.woff2') format('woff2'),
+	     url('fonts/univers-55-regular_ufonts.com.woff') format('woff'),
+	     url('fonts/univers-55-regular_ufonts.com.ttf') format('truetype');
+	font-weight: normal;
+	font-style: normal;
+}
+
+body {
+	font-family: 'Univers 55', 'Helvetica Neue', Arial, sans-serif;
+	margin: 0;
+}
+
+main {
+	padding: 1rem 2rem;
+}
+
+/* Header bar */
+.site-header {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 0.5rem 2rem;
+	background: #1f1f1f;
+	color: #f2f2f2;
+}
+
+.site-header .home {
+	display: flex;
+	align-items: center;
+}
+
+.site-header .home img {
+	height: 40px;
+	width: auto;
+}
+
+/* Dropdown */
+.dropdown {
+	position: relative;
+}
+
+.dropdown-toggle {
+	font: inherit;
+	color: inherit;
+	background: none;
+	border: 1px solid #555;
+	border-radius: 4px;
+	padding: 0.4rem 0.9rem;
+	cursor: pointer;
+}
+
+.dropdown-toggle:hover,
+.dropdown-toggle:focus-visible {
+	background: #333;
+}
+
+.dropdown-menu {
+	display: none;
+	position: absolute;
+	right: 0;
+	top: 100%;
+	min-width: 10rem;
+	margin: 0;
+	padding: 0.25rem 0;
+	list-style: none;
+	background: #2a2a2a;
+	border-radius: 4px;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+	display: block;
+}
+
+.dropdown-menu a {
+	display: block;
+	padding: 0.5rem 1rem;
+	color: #f2f2f2;
+	text-decoration: none;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+	background: #444;
+}
