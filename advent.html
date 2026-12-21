@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Adventskalender – Orden von De Mor</title>
-    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="index.css?v=3" />
   </head>
   <body>
     <header class="site-header">
@@ -53,8 +53,13 @@
       </section>
 
       <nav class="advent-nav" aria-label="Zu einem Tag springen">
+        <div class="advent-weekdays" aria-hidden="true">
+          <span>Mo</span><span>Di</span><span>Mi</span><span>Do</span
+          ><span>Fr</span><span>Sa</span><span>So</span>
+        </div>
         <ul>
-          <li><a href="#tag-1">1</a></li>
+          <!-- 1. Dezember ist ein Dienstag: erste Spalte (Montag) bleibt leer -->
+          <li class="advent-first"><a href="#tag-1">1</a></li>
           <li><a href="#tag-2">2</a></li>
           <li><a href="#tag-3">3</a></li>
           <li><a href="#tag-4">4</a></li>

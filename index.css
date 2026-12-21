@@ -488,27 +488,50 @@ h3 {
   color: var(--bronze-light);
 }
 
-/* ---------- Day jump bar ---------- */
+/* ---------- Day calendar (Mo–So) ---------- */
 .advent-nav {
-  margin-bottom: 3.5rem;
+  max-width: 24rem;
+  margin: 0 auto 3.5rem;
+}
+
+.advent-weekdays,
+.advent-nav ul {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.advent-weekdays {
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  text-align: center;
+  color: var(--bronze-light);
+}
+
+/* Saturday and Sunday headings */
+.advent-weekdays span:nth-child(n + 6) {
+  color: var(--crimson-bright);
 }
 
 .advent-nav ul {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.5rem;
-  max-width: 640px;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   list-style: none;
+}
+
+/* 1 December 2026 is a Tuesday: start in the second column */
+.advent-nav .advent-first {
+  grid-column-start: 2;
 }
 
 .advent-nav a {
   display: grid;
   place-items: center;
-  width: 2.5rem;
-  height: 2.5rem;
+  aspect-ratio: 1;
   font-family: var(--font-display);
   font-size: 1rem;
   color: var(--text);
@@ -550,14 +573,6 @@ h3 {
   text-transform: uppercase;
   letter-spacing: 0.22em;
   color: var(--bronze-light);
-}
-
-.chronicle {
-  margin: 0.35rem auto 0;
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.2rem;
-  color: var(--crimson-bright);
 }
 
 .advent-intro {
