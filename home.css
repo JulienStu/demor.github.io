@@ -1,0 +1,71 @@
+/* Styles for index.html only. Builds on index.css (load it first). */
+
+/* Header and hero share one grid cell, so the hero is centred on the
+   whole screen and not just on the space below the header. */
+.home-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.home-page .site-header,
+.home-hero {
+  grid-area: 1 / 1;
+}
+
+.home-page .site-header {
+  align-self: start;
+}
+
+/* ---------- Blurred castle background ---------- */
+.home-page::before,
+.home-page::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+}
+
+.home-page::before {
+  inset: -1rem; /* bleed past the screen so the blurred edges stay hidden */
+  background: url("img/castle.png") 50% 48% / cover no-repeat;
+  filter: blur(4px);
+}
+
+/* Darkens the image so crest and name stand out */
+.home-page::after {
+  inset: 0;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(14, 13, 12, 0.3),
+    rgba(14, 13, 12, 0.65)
+  );
+}
+
+/* ---------- Crest and name ---------- */
+.home-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 5rem 1.5rem;
+  text-align: center;
+}
+
+.home-crest {
+  width: auto;
+  height: min(clamp(180px, 42vh, 420px), 75vw);
+  filter: drop-shadow(0 12px 30px rgba(0, 0, 0, 0.6));
+}
+
+.home-hero h1 {
+  margin: 0;
+  font-size: clamp(1.7rem, 5vw, 3.75rem);
+  color: var(--text);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.85);
+}
+
+.home-page .site-footer {
+  background: rgba(14, 13, 12, 0.92);
+}
