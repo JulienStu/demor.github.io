@@ -1,4 +1,4 @@
-/* Styles for index.html only. Builds on index.css (load it first). */
+/* Styles for index.html, reused by notFound.html. Builds on index.css (load it first). */
 
 /* Header and hero share one grid cell, so the hero is centred on the
    whole screen and not just on the space below the header. */

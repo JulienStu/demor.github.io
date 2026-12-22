@@ -93,7 +93,7 @@ h3 {
   justify-content: flex-start;
   gap: 2rem;
   align-items: center;
-  padding: 0.5rem 2rem;
+  padding: 0.7rem 2rem;
   background: rgba(14, 13, 12, 0.92);
   backdrop-filter: blur(6px);
   border-bottom: 1px solid var(--line);
@@ -102,6 +102,7 @@ h3 {
 
 .site-header .home {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 0.75rem;
   color: var(--text);
@@ -109,7 +110,7 @@ h3 {
 }
 
 .site-header .home img {
-  height: 40px;
+  height: 50px;
   width: auto;
 }
 
@@ -117,7 +118,7 @@ h3 {
   font-family: var(--font-display);
   text-transform: uppercase;
   letter-spacing: 0.18em;
-  font-size: 0.85rem;
+  font-size: 1rem;
 }
 
 /* ---------- Site nav ---------- */
@@ -132,7 +133,7 @@ h3 {
 .site-nav a {
   display: block;
   padding: 0.4rem 0.9rem;
-  font-size: 0.95rem;
+  font-size: 1.1rem;
   color: var(--text);
   text-decoration: none;
   border: 1px solid transparent;
@@ -338,13 +339,16 @@ h3 {
 }
 
 /* ---------- Responsive ---------- */
+/* Below this width name and nav no longer fit on one line */
+@media (max-width: 920px) {
+  .site-header .brand {
+    display: none;
+  }
+}
+
 @media (max-width: 800px) {
   .site-header {
     padding: 0.5rem 1rem;
-  }
-
-  .site-header .brand {
-    display: none;
   }
 
   .site-nav ul {
@@ -354,7 +358,7 @@ h3 {
 
   .site-nav a {
     padding: 0.35rem 0.5rem;
-    font-size: 0.85rem;
+    font-size: 0.95rem;
   }
 
   .chronicle {
@@ -386,6 +390,6 @@ h3 {
 
   .site-nav a {
     padding: 0.3rem 0.4rem;
-    font-size: 0.8rem;
+    font-size: 0.875rem;
   }
 }
