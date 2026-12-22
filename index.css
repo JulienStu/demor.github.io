@@ -159,7 +159,7 @@ h3 {
   color: var(--bronze-light);
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
   color: var(--bronze-light);
   border-color: var(--line);
 }
