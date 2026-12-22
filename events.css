@@ -1,0 +1,67 @@
+/* Styles for events.html only. Builds on index.css (load it first). */
+
+/* ---------- Event card ---------- */
+.event-card {
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+  padding: 2.5rem 3rem;
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+}
+
+.event-card h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+}
+
+.event-card h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  background: var(--crimson);
+}
+
+/* Date, time and location */
+.event-meta {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 0 1.75rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.event-meta dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--bronze-light);
+}
+
+.event-meta dd {
+  margin: 0.2rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.chronicle .event-description p {
+  margin-bottom: 0.6em;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  .event-card {
+    padding: 1.75rem 1.25rem;
+  }
+}
+
+/* Publishing date, small line above the heading */
+.chronicle .event-published {
+  margin: 0 0 0.75rem;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: #6f685d;
+}
