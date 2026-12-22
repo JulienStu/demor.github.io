@@ -1,0 +1,234 @@
+/* Styles for character.html and character/*.html. Builds on index.css (load it first). */
+
+.characters .hero {
+  padding-bottom: 0;
+}
+
+.characters .hero h1 {
+  margin-bottom: 2rem;
+}
+
+/* ---------- Contents: jump to a battalion ----------
+   Uses the .dropdown / .dropdown-menu styles from index.css;
+   only centers it under the hero. */
+.battalion-nav {
+  width: fit-content;
+  margin: 0 auto 3rem;
+}
+
+.battalion-nav .dropdown-toggle {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.battalion-nav .dropdown-menu {
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  z-index: 5;
+}
+
+/* ---------- Cards (battalion, character facts, bio) ---------- */
+.battalion,
+.char-card,
+.char-bio {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  padding: 2rem 2.5rem;
+  background: linear-gradient(160deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  box-shadow: var(--shadow);
+  scroll-margin-top: 5rem;
+}
+
+.battalion h2,
+.char-bio h2 {
+  font-size: 1.5rem;
+  margin: 0 0 1.25rem;
+}
+
+.battalion h2::after,
+.char-bio h2::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 2px;
+  margin-top: 0.75rem;
+  background: var(--crimson);
+}
+
+.chronicle .roster-empty {
+  margin: 0;
+  font-style: italic;
+  color: var(--muted);
+}
+
+/* ---------- Player heading above each roster table ---------- */
+.chronicle .roster-player {
+  max-width: none;
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+}
+
+.roster-player span {
+  margin-left: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--bronze-light);
+}
+
+/* Space between two players' tables in the same battalion */
+.roster + .roster-player {
+  margin-top: 2rem;
+}
+
+/* ---------- Roster table ---------- */
+.roster {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+}
+
+.roster th {
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  font-weight: normal;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--bronze-light);
+  border-bottom: 1px solid var(--bronze);
+}
+
+.roster td {
+  padding: 0.65rem 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.roster tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.roster tbody tr:hover {
+  background: rgba(179, 23, 29, 0.08);
+}
+
+.roster td:first-child a {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.roster td:first-child a:hover,
+.roster td:first-child a:focus-visible {
+  text-decoration: underline;
+}
+
+/* ---------- Character page ---------- */
+/* .chronicle prefix: beats the left-aligned `.chronicle p` rule in index.css */
+.chronicle .char-title {
+  max-width: none;
+  margin: -1.5rem auto 2rem;
+  text-align: center;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.char-facts {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 0.75rem 2rem;
+  margin: 0;
+}
+
+.char-facts dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--bronze-light);
+  align-self: center;
+}
+
+.char-facts dd {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+}
+
+.char-facts .muted {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.char-back {
+  text-align: center;
+}
+
+.chronicle .char-back {
+  max-width: none;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 800px) {
+  .battalion,
+  .char-card,
+  .char-bio {
+    padding: 1.5rem 1.25rem;
+  }
+
+  /* Stack each table row into a labelled card */
+  .roster thead {
+    display: none;
+  }
+
+  .roster,
+  .roster tbody,
+  .roster tr,
+  .roster td {
+    display: block;
+  }
+
+  .roster tr {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .roster tbody tr:last-child {
+    border-bottom: 0;
+  }
+
+  .roster td {
+    display: grid;
+    grid-template-columns: 7.5rem minmax(0, 1fr);
+    gap: 1rem;
+    padding: 0.2rem 0;
+    border-bottom: 0;
+  }
+
+  .roster td::before {
+    content: attr(data-label);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: var(--bronze-light);
+    align-self: center;
+  }
+
+  .char-facts {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+
+  .char-facts dd {
+    margin-bottom: 0.75rem;
+  }
+}

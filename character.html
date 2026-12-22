@@ -1,0 +1,362 @@
+<!doctype html>
+
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Charaktere – Orden von De Mor</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="character.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="home" href="./index.html">
+        <img src="img/DeMorIcon.png" alt="Orden von De Mor – Startseite" />
+        <span class="brand">Orden von De Mor</span>
+      </a>
+      <nav class="dropdown">
+        <button class="dropdown-toggle" aria-haspopup="true">Seiten ▾</button>
+        <ul class="dropdown-menu">
+          <li><a href="./history.html">Geschichte</a></li>
+          <li><a href="./advent.html">Adventskalender</a></li>
+          <li><a href="./character.html" aria-current="page">Charaktere</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="chronicle characters">
+      <section class="hero">
+        <img
+          class="hero-crest"
+          src="./img/DeMorIcon.png"
+          width="1393"
+          height="1465"
+          alt="Wappen des Ordens von De Mor"
+        />
+        <span class="eyebrow">Orden von De Mor</span>
+        <h1>Charaktere</h1>
+      </section>
+
+      <!-- Inhaltsverzeichnis: für jedes neue Bataillon hier einen Link ergänzen -->
+      <nav class="battalion-nav dropdown" aria-label="Zu einem Bataillon springen">
+        <button class="dropdown-toggle" aria-haspopup="true">
+          Bataillon wählen ▾
+        </button>
+        <ul class="dropdown-menu">
+          <li><a href="#bataillon-1">Bataillon 1</a></li>
+          <li><a href="#bataillon-2">Bataillon 2</a></li>
+          <li><a href="#bataillon-3">Bataillon 3</a></li>
+          <li><a href="#bataillon-4">Bataillon 4</a></li>
+          <li><a href="#bataillon-5">Bataillon 5</a></li>
+          <li><a href="#bataillon-6">Bataillon 6</a></li>
+        </ul>
+      </nav>
+
+      <!--
+        Neues Bataillon: eine <section> unten kopieren, id und Nummer anpassen
+        und oben im Inhaltsverzeichnis einen Link ergänzen.
+
+        Neuer Charakter: eine <tr> in die Tabelle des Spielers einfügen
+        (Vorlage siehe Bataillon 4). Neuer Spieler im Bataillon: die Zeile
+        <p class="roster-player"> und die Tabelle darunter kopieren und den
+        Spielernamen anpassen. Für jeden Charakter unter battalion/<Nummer>/
+        eine Seite anlegen,
+        z. B. battalion/4/lyra-xyrfir.html kopieren.
+        Hat ein Bataillon noch keine Charaktere, steht dort statt der Tabelle
+        <p class="roster-empty">Noch keine Charaktere.</p>
+      -->
+
+      <section class="battalion" id="bataillon-1">
+        <h2>Bataillon 1</h2>
+        <p class="roster-player">Spieler <span>@Nath610</span></p>
+        <table class="roster">
+          <thead>
+            <tr>
+              <th scope="col">Charakter</th>
+              <th scope="col">Rang</th>
+              <th scope="col">Fraktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/nathanel-von-duford.html">Nathanel von Duford</a>
+              </td>
+              <td data-label="Rang">König</td>
+              <td data-label="Fraktion">König</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/sheogorath-rath-sulegk.html">Sheogorath Rath-Sulegk</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/riji-dar.html">Riji-dar</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">Kynval</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/prinz-noa.html">Prinz Noa</a>
+              </td>
+              <td data-label="Rang">Adeliger Fürst</td>
+              <td data-label="Fraktion">General</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/prinz-jariki-von-de-mor.html">Prinz Jariki von De Mor</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">Unheimlicher</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/1/vular-kur.html">Vular-Kur</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">Handwerker</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="battalion" id="bataillon-2">
+        <h2>Bataillon 2</h2>
+        <p class="roster-player">Spieler <span>@Ronaaz</span></p>
+        <table class="roster">
+          <thead>
+            <tr>
+              <th scope="col">Charakter</th>
+              <th scope="col">Rang</th>
+              <th scope="col">Fraktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/ronaaz-n.html">Ronaaz-N</a>
+              </td>
+              <td data-label="Rang">Adeliger Fürst</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/ronaaz-c.html">Ronaaz-c</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/kan-der-eroberer.html">Kan der Eroberer</a>
+              </td>
+              <td data-label="Rang">Adeliger Fürst</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/xardas-dragon.html">Xardas Dragon</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/morokei-der-schlaechter.html">Morokei der Schlächter</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/2/jackson-ragnaroek.html">Jackson Ragnarök</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="battalion" id="bataillon-3">
+        <h2>Bataillon 3</h2>
+        <p class="roster-player">Spieler <span>@Memmi3010</span></p>
+        <table class="roster">
+          <thead>
+            <tr>
+              <th scope="col">Charakter</th>
+              <th scope="col">Rang</th>
+              <th scope="col">Fraktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/3/nymphaea-alba.html">Nymphaea-alba</a>
+              </td>
+              <td data-label="Rang">Adeliger Fürst</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="battalion" id="bataillon-4">
+        <h2>Bataillon 4</h2>
+        <p class="roster-player">Spieler <span>@CozyLemon69</span></p>
+        <table class="roster">
+          <thead>
+            <tr>
+              <th scope="col">Charakter</th>
+              <th scope="col">Rang</th>
+              <th scope="col">Fraktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/lyra-xyrfir.html">Lyra Xyrfir</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">Krieger</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/lemowen.html">Lemowen</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/lemonia-cozami.html">Lemonia Cozami</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/reek-caluussiuss.html">Reek Caluussiuss</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/bendon-bonard.html">Bendon Bonard</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/dagoth-ur-of-dagoth.html">Dagoth Ur of Dagoth</a>
+              </td>
+              <td data-label="Rang">Eleve</td>
+              <td data-label="Fraktion">Magie</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/4/gwendolyn-dragonheart.html">Gwendolyn Dragonheart</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="battalion" id="bataillon-5">
+        <h2>Bataillon 5</h2>
+        <p class="roster-player">Spieler <span>@Zeriosus</span></p>
+        <table class="roster">
+          <thead>
+            <tr>
+              <th scope="col">Charakter</th>
+              <th scope="col">Rang</th>
+              <th scope="col">Fraktion</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/marcas-hussier.html">Marcas Hussier</a>
+              </td>
+              <td data-label="Rang">Ordens Armee</td>
+              <td data-label="Fraktion">Götter</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/ethel-winterstolz.html">Ethel Winterstolz</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/fraiish.html">Fraiish</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/kal-gro-eynz.html">Kal gro-Eynz</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/vaeritheryl.html">Vaeritheryl</a>
+              </td>
+              <td data-label="Rang">Eleve</td>
+              <td data-label="Fraktion">Magie</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/kennt-viele-geheimnisse.html">Kennt-viele-Geheimnisse</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/elisabeth-cerbere.html">Elisabeth Cerbere</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+            <tr>
+              <td data-label="Charakter">
+                <a href="./battalion/5/davidus-telumni.html">Davidus Telumni</a>
+              </td>
+              <td data-label="Rang">Cives - Varet</td>
+              <td data-label="Fraktion">—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="battalion" id="bataillon-6">
+        <h2>Bataillon 6</h2>
+        <p class="roster-empty">Noch keine Charaktere.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img
+        src="./img/DeMorIcon.png"
+        width="1393"
+        height="1465"
+        loading="lazy"
+        alt=""
+      />
+      <span>Orden von De Mor · ESO</span>
+    </footer>
+  </body>
+</html>
