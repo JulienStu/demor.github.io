@@ -18,7 +18,9 @@
   let current = location.pathname;
   if (current.endsWith("/")) current += "index.html";
   let ariaCurrent = "page";
-  if (current.includes("/battalion/")) {
+  // The 404 page can appear at any address, so it never counts as a battalion page.
+  const isNotFound = document.body.classList.contains("not-found");
+  if (current.includes("/battalion/") && !isNotFound) {
     current = new URL("character.html", base).pathname;
     ariaCurrent = "true";
   }
